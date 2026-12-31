@@ -399,8 +399,8 @@ export default function SearchBar({
                 aria-label={reasoningEnabled ? "Disable Reasoning" : "Enable Reasoning"}
                 title={
                   reasoningEnabled
-                    ? "Reasoning preview is enabled but is not connected to the search pipeline"
-                    : "Reasoning preview is currently display-only"
+                    ? "Reasoning bật: LLM sinh thêm sub-query trước khi tìm (cần cấu hình reasoning ở backend)"
+                    : "Bật Reasoning để LLM sinh thêm sub-query cho truy vấn văn bản"
                 }
                 onClick={() => onReasoningToggle?.(!reasoningEnabled)}
                 disabled={disabled}

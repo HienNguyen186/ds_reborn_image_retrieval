@@ -72,6 +72,8 @@ Launcher đặt `VITE_API_BASE_URL` cho tiến trình build/Vite và đọc mặ
 3. **Cache và xếp hạng:** embedding được lưu trong `artifacts/image_search/cache/`; index tổng ở `artifacts/image_search/index.npz`. Vector được chuẩn hóa, so khớp cosine bằng NumPy và gộp điểm các vùng về ảnh gốc.
 4. **API/UI:** mô tả tiếng Việt được mã hóa bằng cùng checkpoint với ảnh. Giao diện hỗ trợ Semantic, Auto, Fusion (các nhánh semantic), tìm ảnh tương tự, tìm bằng ảnh đính kèm và lưới màu 5 × 5. Có thể kết hợp điều kiện trên cùng ảnh bằng `AND`.
 
+5. **Đặc trưng bổ sung (tùy chọn):** `.\backend\run.ps1 -Mode features` đếm người (detector torchvision nhẹ, chạy được trên CPU), trích màu chủ đạo/histogram từ pixel và phân cụm khung cảnh/vị trí. Kết quả lưu riêng trong `artifacts/image_search/features/`, không thay embedding SigLIP2. Xem [mục đặc trưng trong hướng dẫn backend](backend/README.md#đặc-trưng-người-màu-sắc-và-cụm-cảnh).
+
 Pipeline ảnh hiện tại không có thứ tự thời gian, FPS hay timestamp video. `Temporal`/`THEN`, OCR, ASR và rerank VLM chưa được hỗ trợ trong luồng này. Các trường `video_id`/`frame_id` trong API chỉ là định danh tương thích với giao diện; chúng không xác nhận ảnh thuộc một video hoặc thời điểm nào.
 
 `backend/configs/images.json` mặc định dùng `google/siglip2-base-patch16-224`, `device: "auto"` và `region_mode: "grid"`. Có thể dùng file cấu hình khác qua biến môi trường `IMAGE_SEARCH_CONFIG` hoặc tùy chọn `--config` của CLI. Xem [hướng dẫn backend](backend/README.md) để biết các khóa cấu hình, endpoint và giới hạn chi tiết.

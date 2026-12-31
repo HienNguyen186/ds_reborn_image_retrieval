@@ -42,6 +42,9 @@ class SiglipEncoder:
             raise ValueError("This adapter requires a SigLIP/SigLIP2 checkpoint.")
         self.model = self.model.to(self.device).eval()
         self.batch_size = config.batch_size
+        # Zero-shot temperature for person attribute labels (SigLIP learns it).
+        scale = getattr(self.model, "logit_scale", None)
+        self.logit_scale = float(scale.exp().item()) if scale is not None else 100.0
         self.max_length = self.model.config.text_config.max_position_embeddings
         self.last_query_truncated = False
         self._lock = threading.Lock()

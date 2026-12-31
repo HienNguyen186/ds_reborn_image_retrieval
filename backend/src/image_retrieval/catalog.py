@@ -55,6 +55,8 @@ class Catalog:
                         width, height = image.size
                         if image.getexif().get(274, 1) in {5, 6, 7, 8}:
                             width, height = height, width
+                    # PNG verify() must directly follow open(), so reopen.
+                    with Image.open(path) as image:
                         image.verify()
                 except (OSError, ValueError, Image.DecompressionBombError) as exc:
                     error = str(exc)

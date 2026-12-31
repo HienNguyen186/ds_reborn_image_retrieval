@@ -1,0 +1,1497 @@
+{
+"classes_from_labels": {
+"washing_hands": "sink",
+"washing_dishes": "sink",
+"cutting_food": "prep",
+"stirring_mixing": "prep",
+"pouring": "prep",
+"cooking_stove": "stove",
+"sitting": "sit",
+"walking": "walk",
+"standing": "stand",
+"talking": "stand",
+"using_phone": "phone",
+"eating": "eat",
+"drinking": "eat",
+"opening_fridge": "fridge",
+"throwing_trash": "trash",
+"wiping_cleaning": "wipe",
+"carrying": "carry"
+},
+"people": [
+{
+"image_id": "Batch2/17_1000.jpg",
+"person": 3,
+"bbox": [
+216.1,
+156.2,
+332.2,
+287.7
+],
+"action": "sit"
+},
+{
+"image_id": "Batch1/08_2058.jpg",
+"person": 0,
+"bbox": [
+241.2,
+172.2,
+436.1,
+567.2
+],
+"action": "stand"
+},
+{
+"image_id": "Batch3/19_496.jpg",
+"person": 3,
+"bbox": [
+418.6,
+68.4,
+514.2,
+221.2
+],
+"action": "prep"
+},
+{
+"image_id": "Batch3/13_1775.jpg",
+"person": 3,
+"bbox": [
+756.2,
+107.7,
+827.0,
+243.2
+],
+"action": "stove"
+},
+{
+"image_id": "Batch2/20_1039.jpg",
+"person": 4,
+"bbox": [
+386.1,
+167.4,
+483.0,
+284.1
+],
+"action": "prep"
+},
+{
+"image_id": "Batch2/20_1013.jpg",
+"person": 1,
+"bbox": [
+318.3,
+138.0,
+489.5,
+511.1
+],
+"action": "prep"
+},
+{
+"image_id": "Batch2/15_2699.jpg",
+"person": 3,
+"bbox": [
+231.6,
+196.5,
+349.6,
+467.6
+],
+"action": "stand"
+},
+{
+"image_id": "Batch2/11_3499.jpg",
+"person": 1,
+"bbox": [
+495.5,
+97.7,
+580.2,
+222.0
+],
+"action": "prep"
+},
+{
+"image_id": "Batch1/18_3428.jpg",
+"person": 3,
+"bbox": [
+465.7,
+117.9,
+611.1,
+241.7
+],
+"action": "prep"
+},
+{
+"image_id": "Batch1/09_2429.jpg",
+"person": 1,
+"bbox": [
+733.8,
+102.9,
+840.6,
+415.3
+],
+"action": "stand"
+},
+{
+"image_id": "Batch3/13_257.jpg",
+"person": 0,
+"bbox": [
+259.8,
+126.9,
+397.5,
+460.3
+],
+"action": "stand"
+},
+{
+"image_id": "Batch2/15_2164.jpg",
+"person": 0,
+"bbox": [
+556.4,
+123.8,
+748.5,
+305.9
+],
+"action": "sink"
+},
+{
+"image_id": "Batch2/11_3277.jpg",
+"person": 1,
+"bbox": [
+435.5,
+89.1,
+535.7,
+220.6
+],
+"action": "prep"
+},
+{
+"image_id": "Batch3/19_3570.jpg",
+"person": 2,
+"bbox": [
+766.6,
+103.7,
+857.4,
+387.6
+],
+"action": "stand"
+},
+{
+"image_id": "Batch1/16_3173.jpg",
+"person": 2,
+"bbox": [
+222.5,
+142.6,
+362.9,
+414.5
+],
+"action": "walk"
+},
+{
+"image_id": "Batch2/12_3300.jpg",
+"person": 1,
+"bbox": [
+445.1,
+95.8,
+521.6,
+222.0
+],
+"action": "prep"
+},
+{
+"image_id": "Batch2/15_611.jpg",
+"person": 1,
+"bbox": [
+631.8,
+136.8,
+766.3,
+279.7
+],
+"action": "sink"
+},
+{
+"image_id": "Batch1/16_2937.jpg",
+"person": 2,
+"bbox": [
+668.5,
+81.7,
+809.3,
+338.5
+],
+"action": "stove"
+},
+{
+"image_id": "Batch3/19_2887.jpg",
+"person": 1,
+"bbox": [
+667.9,
+191.0,
+862.7,
+596.9
+],
+"action": "stand"
+},
+{
+"image_id": "Batch3/19_2530.jpg",
+"person": 0,
+"bbox": [
+752.6,
+96.7,
+879.0,
+370.5
+],
+"action": "stove"
+},
+{
+"image_id": "Batch3/11_1188.jpg",
+"person": 1,
+"bbox": [
+288.3,
+201.8,
+549.3,
+591.4
+],
+"action": "stand"
+},
+{
+"image_id": "Batch1/09_3317.jpg",
+"person": 0,
+"bbox": [
+148.4,
+315.6,
+455.9,
+676.6
+],
+"action": "walk"
+},
+{
+"image_id": "Batch1/08_1239.jpg",
+"person": 2,
+"bbox": [
+416.6,
+94.2,
+502.8,
+220.1
+],
+"action": "prep"
+},
+{
+"image_id": "Batch1/14_2903.jpg",
+"person": 8,
+"bbox": [
+618.3,
+142.1,
+686.5,
+271.9
+],
+"action": "sink"
+},
+{
+"image_id": "Batch3/19_1219.jpg",
+"person": 0,
+"bbox": [
+784.0,
+87.9,
+937.3,
+466.2
+],
+"action": "carry"
+},
+{
+"image_id": "Batch2/20_2247.jpg",
+"person": 1,
+"bbox": [
+546.0,
+95.3,
+638.2,
+228.6
+],
+"action": "carry"
+},
+{
+"image_id": "Batch3/19_2448.jpg",
+"person": 0,
+"bbox": [
+729.4,
+89.4,
+828.3,
+380.5
+],
+"action": "stove"
+},
+{
+"image_id": "Batch3/19_1515.jpg",
+"person": 1,
+"bbox": [
+718.5,
+168.3,
+827.9,
+402.8
+],
+"action": "stove"
+},
+{
+"image_id": "Batch2/15_502.jpg",
+"person": 1,
+"bbox": [
+544.5,
+84.3,
+652.0,
+252.7
+],
+"action": "wipe"
+},
+{
+"image_id": "Batch1/09_3265.jpg",
+"person": 1,
+"bbox": [
+160.8,
+207.4,
+405.5,
+569.4
+],
+"action": "sit"
+},
+{
+"image_id": "Batch3/19_135.jpg",
+"person": 1,
+"bbox": [
+710.0,
+200.2,
+871.9,
+609.6
+],
+"action": "walk"
+},
+{
+"image_id": "Batch1/18_2167.jpg",
+"person": 0,
+"bbox": [
+748.8,
+88.3,
+849.5,
+374.9
+],
+"action": "stove"
+},
+{
+"image_id": "Batch3/13_2961.jpg",
+"person": 0,
+"bbox": [
+638.3,
+303.5,
+852.0,
+715.3
+],
+"action": "walk"
+},
+{
+"image_id": "Batch1/09_2293.jpg",
+"person": 0,
+"bbox": [
+669.1,
+130.8,
+795.0,
+406.6
+],
+"action": "sink"
+},
+{
+"image_id": "Batch2/12_1763.jpg",
+"person": 1,
+"bbox": [
+507.9,
+96.6,
+608.8,
+239.2
+],
+"action": "prep"
+},
+{
+"image_id": "Batch2/12_680.jpg",
+"person": 0,
+"bbox": [
+626.9,
+153.0,
+771.3,
+333.1
+],
+"action": "sink"
+},
+{
+"image_id": "Batch3/13_2058.jpg",
+"person": 0,
+"bbox": [
+697.6,
+105.4,
+918.9,
+525.5
+],
+"action": "walk"
+},
+{
+"image_id": "Batch2/17_1602.jpg",
+"person": 1,
+"bbox": [
+680.5,
+82.8,
+788.4,
+288.6
+],
+"action": "stand"
+},
+{
+"image_id": "Batch1/09_1809.jpg",
+"person": 2,
+"bbox": [
+561.5,
+81.4,
+687.1,
+240.6
+],
+"action": "sink"
+},
+{
+"image_id": "Batch3/19_316.jpg",
+"person": 1,
+"bbox": [
+636.5,
+65.5,
+759.5,
+282.3
+],
+"action": "prep"
+},
+{
+"image_id": "Batch1/16_2891.jpg",
+"person": 0,
+"bbox": [
+563.7,
+140.3,
+768.3,
+636.8
+],
+"action": "stand"
+},
+{
+"image_id": "Batch2/12_3548.jpg",
+"person": 2,
+"bbox": [
+306.7,
+103.3,
+384.0,
+231.6
+],
+"action": "sit"
+},
+{
+"image_id": "Batch3/13_1605.jpg",
+"person": 0,
+"bbox": [
+478.4,
+77.4,
+578.6,
+238.5
+],
+"action": "stand"
+},
+{
+"image_id": "Batch3/13_330.jpg",
+"person": 0,
+"bbox": [
+495.7,
+185.3,
+648.7,
+597.1
+],
+"action": "stand"
+},
+{
+"image_id": "Batch2/17_487.jpg",
+"person": 2,
+"bbox": [
+487.2,
+89.2,
+583.0,
+248.6
+],
+"action": "prep"
+},
+{
+"image_id": "Batch2/12_2270.jpg",
+"person": 4,
+"bbox": [
+174.8,
+153.0,
+351.1,
+443.9
+],
+"action": "stand"
+},
+{
+"image_id": "Batch2/15_1248.jpg",
+"person": 1,
+"bbox": [
+510.3,
+91.3,
+664.2,
+261.6
+],
+"action": "prep"
+},
+{
+"image_id": "Batch2/12_3177.jpg",
+"person": 0,
+"bbox": [
+217.5,
+239.4,
+456.8,
+682.2
+],
+"action": "walk"
+},
+{
+"image_id": "Batch2/16_1127.jpg",
+"person": 0,
+"bbox": [
+838.9,
+98.6,
+975.8,
+425.4
+],
+"action": "stove"
+},
+{
+"image_id": "Batch1/16_2934.jpg",
+"person": 2,
+"bbox": [
+657.3,
+84.5,
+808.1,
+338.0
+],
+"action": "stove"
+},
+{
+"image_id": "Batch3/19_1407.jpg",
+"person": 4,
+"bbox": [
+845.8,
+63.5,
+925.6,
+179.0
+],
+"action": "stand"
+},
+{
+"image_id": "Batch2/17_1372.jpg",
+"person": 0,
+"bbox": [
+517.3,
+137.5,
+712.2,
+608.3
+],
+"action": "stand"
+},
+{
+"image_id": "Batch3/19_888.jpg",
+"person": 2,
+"bbox": [
+860.0,
+68.2,
+944.1,
+378.5
+],
+"action": "stand"
+},
+{
+"image_id": "Batch2/12_981.jpg",
+"person": 2,
+"bbox": [
+653.4,
+261.2,
+813.2,
+684.9
+],
+"action": "fridge"
+},
+{
+"image_id": "Batch1/16_2896.jpg",
+"person": 2,
+"bbox": [
+505.1,
+107.3,
+601.5,
+257.6
+],
+"action": "prep"
+},
+{
+"image_id": "Batch1/16_2342.jpg",
+"person": 1,
+"bbox": [
+294.0,
+184.8,
+475.7,
+602.6
+],
+"action": "eat"
+},
+{
+"image_id": "Batch2/12_2233.jpg",
+"person": 2,
+"bbox": [
+263.2,
+127.3,
+392.0,
+457.5
+],
+"action": "stand"
+},
+{
+"image_id": "Batch3/19_2821.jpg",
+"person": 5,
+"bbox": [
+653.6,
+80.9,
+714.8,
+176.4
+],
+"action": "stand"
+},
+{
+"image_id": "Batch3/19_1390.jpg",
+"person": 2,
+"bbox": [
+387.0,
+80.4,
+466.7,
+225.0
+],
+"action": "stand"
+},
+{
+"image_id": "Batch1/08_1183.jpg",
+"person": 5,
+"bbox": [
+264.4,
+67.7,
+341.9,
+208.3
+],
+"action": "stand"
+},
+{
+"image_id": "Batch2/15_2663.jpg",
+"person": 0,
+"bbox": [
+638.6,
+148.6,
+895.8,
+696.1
+],
+"action": "walk"
+},
+{
+"image_id": "Batch1/14_3538.jpg",
+"person": 1,
+"bbox": [
+631.3,
+137.2,
+762.0,
+341.5
+],
+"action": "sink"
+},
+{
+"image_id": "Batch1/16_2017.jpg",
+"person": 4,
+"bbox": [
+681.9,
+211.2,
+949.8,
+707.6
+],
+"action": "fridge"
+},
+{
+"image_id": "Batch1/16_2586.jpg",
+"person": 3,
+"bbox": [
+573.4,
+94.8,
+645.3,
+247.3
+],
+"action": "stand"
+},
+{
+"image_id": "Batch2/12_2221.jpg",
+"person": 2,
+"bbox": [
+142.6,
+203.6,
+328.5,
+458.7
+],
+"action": "prep"
+},
+{
+"image_id": "Batch2/15_2035.jpg",
+"person": 1,
+"bbox": [
+498.1,
+63.7,
+635.8,
+260.2
+],
+"action": "wipe"
+},
+{
+"image_id": "Batch1/16_2300.jpg",
+"person": 3,
+"bbox": [
+465.9,
+81.9,
+583.8,
+237.0
+],
+"action": "stand"
+},
+{
+"image_id": "Batch3/13_3540.jpg",
+"person": 0,
+"bbox": [
+791.3,
+83.3,
+912.1,
+436.5
+],
+"action": "stand"
+},
+{
+"image_id": "Batch1/08_1609.jpg",
+"person": 5,
+"bbox": [
+170.6,
+245.6,
+369.1,
+481.5
+],
+"action": "prep"
+},
+{
+"image_id": "Batch1/08_2362.jpg",
+"person": 2,
+"bbox": [
+487.4,
+103.6,
+586.4,
+230.2
+],
+"action": "prep"
+},
+{
+"image_id": "Batch1/08_3023.jpg",
+"person": 0,
+"bbox": [
+344.3,
+190.2,
+585.9,
+630.1
+],
+"action": "walk"
+},
+{
+"image_id": "Batch2/15_1711.jpg",
+"person": 0,
+"bbox": [
+634.1,
+116.1,
+756.4,
+316.6
+],
+"action": "sink"
+},
+{
+"image_id": "Batch2/17_741.jpg",
+"person": 6,
+"bbox": [
+141.4,
+190.4,
+239.0,
+359.4
+],
+"action": "sit"
+},
+{
+"image_id": "Batch2/11_3423.jpg",
+"person": 0,
+"bbox": [
+611.3,
+80.7,
+710.9,
+303.0
+],
+"action": "stand"
+},
+{
+"image_id": "Batch3/13_1178.jpg",
+"person": 3,
+"bbox": [
+576.3,
+83.3,
+644.9,
+238.0
+],
+"action": "stand"
+},
+{
+"image_id": "Batch2/15_1734.jpg",
+"person": 0,
+"bbox": [
+582.9,
+141.5,
+784.0,
+386.7
+],
+"action": "sink"
+},
+{
+"image_id": "Batch1/08_2674.jpg",
+"person": 4,
+"bbox": [
+897.0,
+122.5,
+991.8,
+244.7
+],
+"action": "stand"
+},
+{
+"image_id": "Batch2/17_2492.jpg",
+"person": 1,
+"bbox": [
+824.2,
+99.9,
+928.3,
+421.4
+],
+"action": "stand"
+},
+{
+"image_id": "Batch3/19_3116.jpg",
+"person": 5,
+"bbox": [
+494.6,
+133.3,
+591.2,
+288.7
+],
+"action": "prep"
+},
+{
+"image_id": "Batch1/14_2909.jpg",
+"person": 9,
+"bbox": [
+708.8,
+129.0,
+839.1,
+396.0
+],
+"action": "stove"
+},
+{
+"image_id": "Batch2/20_1072.jpg",
+"person": 3,
+"bbox": [
+439.5,
+103.5,
+528.5,
+239.7
+],
+"action": "stand"
+},
+{
+"image_id": "Batch3/19_3224.jpg",
+"person": 2,
+"bbox": [
+588.3,
+62.1,
+691.5,
+247.6
+],
+"action": "stand"
+},
+{
+"image_id": "Batch1/18_2246.jpg",
+"person": 1,
+"bbox": [
+551.8,
+40.6,
+639.0,
+251.5
+],
+"action": "stand"
+},
+{
+"image_id": "Batch1/16_2722.jpg",
+"person": 1,
+"bbox": [
+510.1,
+87.2,
+616.9,
+248.7
+],
+"action": "prep"
+},
+{
+"image_id": "Batch2/12_2353.jpg",
+"person": 0,
+"bbox": [
+386.8,
+202.7,
+638.2,
+586.6
+],
+"action": "stand"
+},
+{
+"image_id": "Batch3/11_1052.jpg",
+"person": 3,
+"bbox": [
+483.3,
+65.7,
+573.9,
+239.3
+],
+"action": "stand"
+},
+{
+"image_id": "Batch3/19_3136.jpg",
+"person": 1,
+"bbox": [
+706.0,
+81.2,
+814.7,
+303.0
+],
+"action": "stove"
+},
+{
+"image_id": "Batch1/08_3035.jpg",
+"person": 4,
+"bbox": [
+624.2,
+171.7,
+762.9,
+352.0
+],
+"action": "sink"
+},
+{
+"image_id": "Batch1/18_2369.jpg",
+"person": 0,
+"bbox": [
+516.1,
+65.7,
+607.3,
+244.5
+],
+"action": "stand"
+},
+{
+"image_id": "Batch3/11_2279.jpg",
+"person": 1,
+"bbox": [
+116.1,
+158.4,
+250.1,
+232.2
+],
+"action": "sit"
+},
+{
+"image_id": "Batch2/15_87.jpg",
+"person": 2,
+"bbox": [
+723.8,
+85.1,
+826.6,
+332.1
+],
+"action": "stove"
+},
+{
+"image_id": "Batch1/08_2480.jpg",
+"person": 2,
+"bbox": [
+640.8,
+61.6,
+744.2,
+278.2
+],
+"action": "prep"
+},
+{
+"image_id": "Batch1/18_2131.jpg",
+"person": 0,
+"bbox": [
+736.1,
+91.2,
+856.6,
+376.3
+],
+"action": "stove"
+},
+{
+"image_id": "Batch1/08_3224.jpg",
+"person": 0,
+"bbox": [
+613.6,
+62.9,
+709.0,
+279.3
+],
+"action": "stand"
+},
+{
+"image_id": "Batch3/13_1227.jpg",
+"person": 2,
+"bbox": [
+706.0,
+80.6,
+813.4,
+399.9
+],
+"action": "stove"
+},
+{
+"image_id": "Batch2/12_1912.jpg",
+"person": 4,
+"bbox": [
+296.1,
+91.4,
+375.8,
+201.7
+],
+"action": "stand"
+},
+{
+"image_id": "Batch3/19_732.jpg",
+"person": 2,
+"bbox": [
+826.7,
+69.5,
+929.4,
+402.1
+],
+"action": "stove"
+},
+{
+"image_id": "Batch3/19_945.jpg",
+"person": 1,
+"bbox": [
+855.0,
+73.4,
+949.8,
+405.5
+],
+"action": "stand"
+},
+{
+"image_id": "Batch2/20_1062.jpg",
+"person": 3,
+"bbox": [
+286.2,
+170.3,
+454.4,
+516.5
+],
+"action": "prep"
+},
+{
+"image_id": "Batch2/17_2105.jpg",
+"person": 2,
+"bbox": [
+276.3,
+168.5,
+401.4,
+361.5
+],
+"action": "prep"
+},
+{
+"image_id": "Batch2/16_1070.jpg",
+"person": 1,
+"bbox": [
+684.1,
+113.6,
+779.9,
+300.3
+],
+"action": "stove"
+},
+{
+"image_id": "Batch1/08_2900.jpg",
+"person": 3,
+"bbox": [
+708.7,
+109.5,
+819.1,
+278.7
+],
+"action": "stand"
+},
+{
+"image_id": "Batch3/19_1322.jpg",
+"person": 0,
+"bbox": [
+381.6,
+199.5,
+596.9,
+657.2
+],
+"action": "carry"
+},
+{
+"image_id": "Batch1/08_1530.jpg",
+"person": 6,
+"bbox": [
+554.8,
+129.4,
+648.7,
+256.0
+],
+"action": "prep"
+},
+{
+"image_id": "Batch2/17_1146.jpg",
+"person": 2,
+"bbox": [
+594.3,
+67.8,
+672.1,
+262.9
+],
+"action": "stand"
+},
+{
+"image_id": "Batch3/19_3556.jpg",
+"person": 3,
+"bbox": [
+763.4,
+98.6,
+857.1,
+389.2
+],
+"action": "stove"
+},
+{
+"image_id": "Batch2/12_934.jpg",
+"person": 0,
+"bbox": [
+331.4,
+180.6,
+527.1,
+619.4
+],
+"action": "carry"
+},
+{
+"image_id": "Batch2/15_256.jpg",
+"person": 3,
+"bbox": [
+550.3,
+86.1,
+660.1,
+254.2
+],
+"action": "prep"
+},
+{
+"image_id": "Batch2/12_3107.jpg",
+"person": 0,
+"bbox": [
+669.1,
+70.0,
+773.1,
+295.3
+],
+"action": "stove"
+},
+{
+"image_id": "Batch3/11_2453.jpg",
+"person": 2,
+"bbox": [
+467.7,
+91.2,
+541.5,
+221.1
+],
+"action": "stand"
+},
+{
+"image_id": "Batch1/08_353.jpg",
+"person": 0,
+"bbox": [
+644.3,
+64.9,
+704.0,
+182.4
+],
+"action": "stand"
+},
+{
+"image_id": "Batch2/17_912.jpg",
+"person": 4,
+"bbox": [
+669.6,
+113.7,
+755.6,
+277.5
+],
+"action": "sink"
+},
+{
+"image_id": "Batch2/12_2800.jpg",
+"person": 2,
+"bbox": [
+120.1,
+143.2,
+183.5,
+257.8
+],
+"action": "walk"
+},
+{
+"image_id": "Batch3/11_1553.jpg",
+"person": 2,
+"bbox": [
+405.4,
+72.5,
+469.3,
+211.6
+],
+"action": "stand"
+},
+{
+"image_id": "Batch2/20_1850.jpg",
+"person": 3,
+"bbox": [
+522.1,
+103.8,
+594.1,
+245.4
+],
+"action": "eat"
+},
+{
+"image_id": "Batch3/19_2974.jpg",
+"person": 2,
+"bbox": [
+182.3,
+169.4,
+371.3,
+535.6
+],
+"action": "walk"
+},
+{
+"image_id": "Batch2/20_256.jpg",
+"person": 0,
+"bbox": [
+692.8,
+77.3,
+814.0,
+349.1
+],
+"action": "stove"
+},
+{
+"image_id": "Batch1/09_1929.jpg",
+"person": 0,
+"bbox": [
+659.6,
+238.9,
+877.8,
+624.9
+],
+"action": "trash"
+},
+{
+"image_id": "Batch3/19_3008.jpg",
+"person": 3,
+"bbox": [
+564.5,
+119.6,
+655.0,
+225.3
+],
+"action": "prep"
+},
+{
+"image_id": "Batch1/08_2064.jpg",
+"person": 1,
+"bbox": [
+806.0,
+139.1,
+933.5,
+521.5
+],
+"action": "walk"
+},
+{
+"image_id": "Batch3/11_1606.jpg",
+"person": 3,
+"bbox": [
+210.1,
+77.9,
+264.3,
+180.2
+],
+"action": "stand"
+},
+{
+"image_id": "Batch2/17_2514.jpg",
+"person": 0,
+"bbox": [
+767.8,
+154.3,
+884.6,
+494.9
+],
+"action": "walk"
+},
+{
+"image_id": "Batch2/11_3055.jpg",
+"person": 0,
+"bbox": [
+510.0,
+95.2,
+605.7,
+260.8
+],
+"action": "prep"
+},
+{
+"image_id": "Batch2/12_2557.jpg",
+"person": 0,
+"bbox": [
+319.8,
+224.8,
+522.4,
+629.1
+],
+"action": "trash"
+},
+{
+"image_id": "Batch2/17_401.jpg",
+"person": 3,
+"bbox": [
+635.8,
+72.9,
+727.8,
+280.6
+],
+"action": "stand"
+},
+{
+"image_id": "Batch1/18_1932.jpg",
+"person": 1,
+"bbox": [
+576.5,
+50.5,
+653.4,
+263.3
+],
+"action": "stand"
+},
+{
+"image_id": "Batch2/12_1826.jpg",
+"person": 0,
+"bbox": [
+290.7,
+126.3,
+439.8,
+460.8
+],
+"action": "prep"
+},
+{
+"image_id": "Batch1/08_1512.jpg",
+"person": 1,
+"bbox": [
+76.6,
+326.8,
+328.0,
+713.8
+],
+"action": "stand"
+},
+{
+"image_id": "Batch2/12_2800.jpg",
+"person": 1,
+"bbox": [
+504.3,
+96.7,
+603.9,
+251.7
+],
+"action": "prep"
+},
+{
+"image_id": "Batch3/13_66.jpg",
+"person": 0,
+"bbox": [
+482.4,
+179.6,
+638.7,
+587.6
+],
+"action": "stand"
+},
+{
+"image_id": "Batch3/19_1125.jpg",
+"person": 3,
+"bbox": [
+260.1,
+95.1,
+347.2,
+209.2
+],
+"action": "walk"
+},
+{
+"image_id": "Batch1/08_1445.jpg",
+"person": 4,
+"bbox": [
+313.5,
+282.3,
+584.3,
+702.5
+],
+"action": "walk"
+},
+{
+"image_id": "Batch1/09_3201.jpg",
+"person": 1,
+"bbox": [
+725.4,
+172.2,
+886.7,
+609.9
+],
+"action": "stand"
+},
+{
+"image_id": "Batch1/08_499.jpg",
+"person": 0,
+"bbox": [
+565.7,
+131.4,
+676.3,
+239.9
+],
+"action": "prep"
+}
+]
+}

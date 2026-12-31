@@ -1,0 +1,164 @@
+[
+ {
+  "id": "k01",
+  "cat": "ao_mau",
+  "q": "người đàn ông mặc áo sơ mi kẻ caro đỏ đang đi bộ cạnh bàn ăn",
+  "t": "08_2444"
+ },
+ {
+  "id": "k02",
+  "cat": "hanh_dong",
+  "q": "một người đàn ông mặc áo khoác xanh đậm đang cúi xuống lấy đồ ở gần camera",
+  "t": "08_1705"
+ },
+ {
+  "id": "k03",
+  "cat": "ao_mau",
+  "q": "hai người đàn ông đứng cạnh bếp nấu, một người mặc áo trắng, có túi đồ trên sàn",
+  "t": "08_620"
+ },
+ {
+  "id": "k04",
+  "cat": "ao_mau",
+  "q": "một người đàn ông mặc áo sơ mi xanh dương đứng ở bếp nấu và một phụ nữ đứng cạnh bồn rửa",
+  "t": "09_126"
+ },
+ {
+  "id": "k05",
+  "cat": "hanh_dong",
+  "q": "hai người đàn ông đeo camera trên đầu, một người mặc áo sơ mi xanh dương đang mở tủ gần camera",
+  "t": "09_3183"
+ },
+ {
+  "id": "k06",
+  "cat": "ao_mau",
+  "q": "nhiều người trong bếp, một người đàn ông mặc áo len nâu có sọc ngang đứng gần thùng rác",
+  "t": "11_1023"
+ },
+ {
+  "id": "k07",
+  "cat": "hanh_dong",
+  "q": "một người đàn ông đứng một mình ở bồn rửa đang rửa bát",
+  "t": "11_2818"
+ },
+ {
+  "id": "k08",
+  "cat": "hanh_dong",
+  "q": "người đàn ông mặc áo thể thao xanh đang cắt đồ ăn ở đảo bếp, một người áo sơ mi xanh đứng cạnh ghế",
+  "t": "12_2716"
+ },
+ {
+  "id": "k09",
+  "cat": "ao_mau",
+  "q": "người đàn ông mặc áo khoác đen đứng gần camera nhìn về phía đảo bếp, ba người khác ở phía sau",
+  "t": "12_2056"
+ },
+ {
+  "id": "k10",
+  "cat": "hanh_dong",
+  "q": "hai người đàn ông đứng ở bồn rửa, một người mặc áo sơ mi xanh dương đang rửa đồ",
+  "t": "12_143"
+ },
+ {
+  "id": "k11",
+  "cat": "ao_mau",
+  "q": "người đàn ông đeo kính mặc áo sơ mi kẻ caro đứng gần camera, hai người khác đang nói chuyện",
+  "t": "13_2901"
+ },
+ {
+  "id": "k12",
+  "cat": "vat_the",
+  "q": "một bát đồ ăn màu cam đặt trên sàn gần camera, người mặc áo caro đang cắt rau ở đảo bếp",
+  "t": "13_1224"
+ },
+ {
+  "id": "k13",
+  "cat": "ao_mau",
+  "q": "người đàn ông mặc áo kẻ caro đỏ đứng quay lưng ở đảo bếp",
+  "t": "13_350"
+ },
+ {
+  "id": "k14",
+  "cat": "ao_mau",
+  "q": "người mặc áo thun xanh navy đứng ở bếp nấu, người mặc áo sơ mi xanh nhạt ở phía sau",
+  "t": "14_420"
+ },
+ {
+  "id": "k15",
+  "cat": "ao_mau",
+  "q": "người đàn ông mặc áo len sọc nâu đứng quay lưng gần camera, một phụ nữ tóc dài ở bên trái",
+  "t": "16_2955"
+ },
+ {
+  "id": "k16",
+  "cat": "so_nguoi",
+  "q": "một phụ nữ mặc áo đen đứng ở đầu đảo bếp, hai người đàn ông đang chuẩn bị đồ ăn",
+  "t": "16_2229"
+ },
+ {
+  "id": "k17",
+  "cat": "ao_mau",
+  "q": "một phụ nữ tóc đen dài mặc áo trắng quần nâu đứng giữa bếp, nhiều người xung quanh",
+  "t": "17_1527"
+ },
+ {
+  "id": "k18",
+  "cat": "ao_mau",
+  "q": "người đàn ông mặc áo thun trắng rộng đứng giữa một phụ nữ và một người áo xanh đang trộn đồ ăn",
+  "t": "17_2312"
+ },
+ {
+  "id": "k19",
+  "cat": "so_nguoi",
+  "q": "một người đàn ông áo trắng và một phụ nữ áo trắng đứng ở bếp nấu, không có ai khác",
+  "t": "18_3230"
+ },
+ {
+  "id": "k20",
+  "cat": "hanh_dong",
+  "q": "một phụ nữ mặc áo khoác trắng quần đen đang buộc tóc",
+  "t": "19_3477"
+ },
+ {
+  "id": "k21",
+  "cat": "ao_mau",
+  "q": "người đàn ông mặc áo thể thao xanh navy đứng quay lưng ở đầu đảo bếp",
+  "t": "19_812"
+ },
+ {
+  "id": "k22",
+  "cat": "hanh_dong",
+  "q": "hai người ngồi trên ghế sofa đỏ phía sau, một người đàn ông áo xám đứng ở bếp",
+  "t": "20_1509"
+ },
+ {
+  "id": "k23",
+  "cat": "vat_the",
+  "q": "người đàn ông hói nhìn thẳng vào camera, tay che ống kính",
+  "t": "20_3449"
+ },
+ {
+  "id": "k24",
+  "cat": "ao_mau",
+  "q": "người đàn ông mặc áo sơ mi caro xanh khoanh tay đứng gần camera, một phụ nữ áo trắng đứng cạnh",
+  "t": "20_487"
+ },
+ {
+  "id": "k25",
+  "cat": "ao_mau",
+  "q": "hai người đàn ông đứng cạnh nhau ở quầy phía sau, một người mặc áo sơ mi xanh dương, đảo bếp không có ai",
+  "t": "12_1344"
+ },
+ {
+  "id": "k26",
+  "cat": "so_nguoi",
+  "q": "một người đàn ông áo xám đứng một mình ở góc bếp gần tủ lạnh",
+  "t": "11_2019"
+ },
+ {
+  "id": "k27",
+  "cat": "so_nguoi",
+  "q": "năm người đứng quanh đảo bếp và bếp nấu",
+  "t": "08_2704"
+ }
+]

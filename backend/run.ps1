@@ -1,7 +1,9 @@
 param(
-    [ValidateSet('doctor', 'index', 'serve', 'dev', 'test', 'build', 'frontend')]
+    [ValidateSet('doctor', 'index', 'features', 'captions', 'serve', 'dev', 'test', 'build', 'frontend')]
     [string]$Mode = 'serve',
-    [switch]$Rebuild
+    [switch]$Rebuild,
+    # features mode only: tasks to compute (people, persons, colors, clusters)
+    [string]$Only = 'people,persons,colors,clusters'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -49,6 +51,15 @@ try {
             if ($Rebuild) { $indexArgs += '--rebuild' }
             & $pythonExe @indexArgs
         }
+        'features' {
+            $featureArgs = @('-X', 'utf8', '-m', 'src.image_retrieval.cli', 'features', '--only', $Only)
+            if ($Rebuild) { $featureArgs += '--rebuild' }
+            & $pythonExe @featureArgs
+        }
+        'captions' {
+            # Free-form descriptions with the local VLM (Ollama). Resumable; Ctrl+C keeps what is done.
+            & $pythonExe -X utf8 -m src.image_retrieval.cli captions
+        }
         'test' { & $pythonExe -X utf8 -m unittest discover -s tests -p 'test_image*.py' -v }
         'serve' {
             if (-not (Test-Path -LiteralPath (Join-Path $projectDir 'frontend\dist\index.html'))) {
@@ -63,8 +74,15 @@ try {
             $previousDresUrl = $env:VITE_SUBMISSION
             $previousDresUser = $env:VITE_TEAM_ID
             $previousDresPassword = $env:VITE_TEAM_PASSWORD
+            $previousAssetBases = @('VITE_DATA_BASE_URL', 'VITE_KEYFRAMES_BASE_URL', 'VITE_VIDEOS_BASE_URL', 'VITE_MAP_KEYFRAMES_BASE_URL') | ForEach-Object {
+                @{ Name = $_; Value = [Environment]::GetEnvironmentVariable($_, 'Process') }
+            }
             try {
-                $env:VITE_API_BASE_URL = 'http://127.0.0.1:8000'
+                # Built UI is served by FastAPI: use the page's host for LAN too.
+                $env:VITE_API_BASE_URL = if ($Mode -eq 'build') { '/' } else { 'http://127.0.0.1:8000' }
+                foreach ($assetBase in $previousAssetBases) {
+                    Set-Item -LiteralPath "Env:$($assetBase.Name)" -Value ''
+                }
                 $dresConfig = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'configs\dres.json') -Raw | ConvertFrom-Json
                 $env:VITE_SUBMISSION = $dresConfig.base_url
                 $env:VITE_TEAM_ID = $dresConfig.username
@@ -85,7 +103,7 @@ try {
                     @{ Name = 'VITE_SUBMISSION'; Value = $previousDresUrl },
                     @{ Name = 'VITE_TEAM_ID'; Value = $previousDresUser },
                     @{ Name = 'VITE_TEAM_PASSWORD'; Value = $previousDresPassword }
-                )) {
+                ) + @($previousAssetBases)) {
                     if ($null -eq $savedSetting.Value) { Remove-Item -LiteralPath "Env:$($savedSetting.Name)" -ErrorAction SilentlyContinue }
                     else { Set-Item -LiteralPath "Env:$($savedSetting.Name)" -Value $savedSetting.Value }
                 }

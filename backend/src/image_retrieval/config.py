@@ -3,7 +3,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
-from dataclasses import dataclass, fields
+from dataclasses import dataclass, field, fields
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
@@ -22,6 +22,11 @@ class Config:
     region_mode: str = "grid"
     local_files_only: bool = False
     preload_model: bool = False
+    # Optional people/colour/location features; see features/config.py. Not
+    # part of the embedding signature, so editing it never invalidates SigLIP.
+    features: dict = field(default_factory=dict, hash=False, compare=False)
+    # Optional LLM query rewriting; see reasoning.py. API keys come from env.
+    reasoning: dict = field(default_factory=dict, hash=False, compare=False)
 
     def __post_init__(self):
         for key in ("data_root", "index_root", "cache_root"):
@@ -34,6 +39,10 @@ class Config:
             raise ValueError("precision must be auto, fp32 or fp16")
         if not 1 <= self.batch_size <= 128:
             raise ValueError("batch_size must be between 1 and 128")
+        from .features.config import FeatureConfig
+        object.__setattr__(self, "feature_config", FeatureConfig.from_dict(self.features))
+        from .reasoning import ReasoningConfig
+        object.__setattr__(self, "reasoning_config", ReasoningConfig.from_dict(self.reasoning))
 
     @property
     def signature(self) -> str:

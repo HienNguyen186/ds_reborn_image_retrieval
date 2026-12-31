@@ -18,7 +18,20 @@ from .thumbnails import thumbnail_path
 from .dres_submission import make_router as make_submission_router
 
 
-class SearchRequest(LegacyOptions):
+class FeatureFilters(BaseModel):
+    """Optional filters on people/cluster metadata; absent = old behaviour."""
+    people_min: int | None = Field(default=None, ge=0, le=500)
+    people_max: int | None = Field(default=None, ge=0, le=500)
+    people_confidence: float | None = Field(default=None, gt=0, le=1)
+    cluster_ids: list[str] = Field(default_factory=list, max_length=200)
+    # Same-person attribute filters (keys from /api/features/labels).
+    garments: list[str] = Field(default_factory=list, max_length=20)
+    patterns: list[str] = Field(default_factory=list, max_length=10)
+    actions: list[str] = Field(default_factory=list, max_length=20)
+    garment_colors: list[str] = Field(default_factory=list, max_length=11)
+
+
+class SearchRequest(LegacyOptions, FeatureFilters):
     query: str = Field(min_length=1, max_length=4000)
     top_k: int = Field(default=60, ge=1, le=500)
     batches: list[str] = Field(default_factory=list, max_length=100)
@@ -44,6 +57,15 @@ class SimilarRequest(BaseModel):
     top_k: int = Field(default=60, ge=1, le=500)
     batches: list[str] = Field(default_factory=list, max_length=100)
     use_regions: bool = True
+    # combined=true (or any weights) ranks by normalised semantic/people/
+    # color/location components; default keeps the SigLIP-only ranking.
+    combined: bool = False
+    weights: dict[str, float] | None = None
+    people_confidence: float | None = Field(default=None, gt=0, le=1)
+
+
+class ReasoningRequest(BaseModel):
+    query: str = Field(min_length=1, max_length=4000)
 
 
 class BuildRequest(BaseModel):
@@ -114,21 +136,61 @@ def create_app(config: Config | None = None, encoder_factory=None):
         request = payload if isinstance(payload, SearchRequest) else SearchRequest.model_validate(payload)
         check_mode(request.search_mode, request.query)
         legacy = app.state.legacy
+        allowed = legacy.filter_ids(request.video_ids)
+        feature_ids, feature_warnings = legacy.service.feature_filter(
+            request.people_min, request.people_max, request.people_confidence, request.cluster_ids,
+            request.garments, request.patterns, request.actions, request.garment_colors)
+        if feature_ids is not None:
+            allowed = feature_ids if allowed is None else allowed & feature_ids
         clauses = [part.strip() for part in re.split(r"\bAND\b", request.query) if part.strip()] if request.use_split else []
         if len(clauses) > 8:
             raise ValueError("Tối đa 8 mệnh đề AND cho một truy vấn.")
         if request.use_split and not clauses:
             raise ValueError("Cần mô tả ảnh giữa các mệnh đề AND.")
         response = legacy.service.search(request.query, request.top_k, request.batches, request.use_regions,
-                                          image_ids=legacy.filter_ids(request.video_ids),
-                                          sub_queries=clauses if len(clauses) > 1 else None)
+                                          image_ids=allowed,
+                                          sub_queries=clauses if len(clauses) > 1 else None,
+                                          reasoning=request.reasoning, people_confidence=request.people_confidence)
+        if request.people_confidence is not None:
+            legacy.service.enrich(response["results"], request.people_confidence)
+        response["warnings"] = response.get("warnings", []) + feature_warnings
         return legacy.response(response, request.dataset, request.search_mode)
 
     app.state.compat_search = compat_search
 
     @app.post("/api/similar")
     def similar(request: SimilarRequest):
-        return run_search(app.state.service.similar, **request.model_dump())
+        values = request.model_dump()
+        combined, weights, confidence = values.pop("combined"), values.pop("weights"), values.pop("people_confidence")
+        if combined or weights:
+            return run_search(app.state.service.similar_combined, weights=weights,
+                              people_confidence=confidence, **values)
+        return run_search(app.state.service.similar, **values)
+
+    @app.get("/api/features/status")
+    def features_status():
+        return app.state.service.features_status()
+
+    @app.get("/api/features/labels")
+    def feature_labels():
+        return {"labels": app.state.service.reasoning_labels(),
+                "note": "Nhãn zero-shot SigLIP 2; dùng làm khóa cho garments/patterns/actions/garment_colors."}
+
+    @app.post("/api/reasoning/expand")
+    def reasoning_expand(request: ReasoningRequest):
+        def run():
+            result, warning = app.state.service.reasoner().expand(request.query, app.state.service.reasoning_labels())
+            return {"query": request.query, "reasoning": result, "warnings": [warning] if warning else []}
+        return run_search(run)
+
+    @app.get("/api/features/clusters")
+    def feature_clusters(sample: int = Query(6, ge=0, le=50)):
+        return app.state.service.clusters(sample)
+
+    @app.get("/api/features/image/{image_id:path}")
+    def image_features(image_id: str, people_confidence: float | None = Query(None, gt=0, le=1)):
+        return run_search(app.state.service.image_features, image_id=image_id,
+                          people_confidence=people_confidence)
 
     app.include_router(make_router(run_search))
     app.include_router(make_extras_router(run_search))

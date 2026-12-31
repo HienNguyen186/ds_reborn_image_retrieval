@@ -21,5 +21,6 @@ __pycache__/
 .env
 .env.*
 !.env.example
+!/frontend/.env.lan.example
 *.log
 /FETCH_HEAD

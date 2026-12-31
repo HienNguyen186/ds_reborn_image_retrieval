@@ -9,5 +9,90 @@
   "batch_size": 4,
   "region_mode": "grid",
   "local_files_only": false,
-  "preload_model": true
+  "preload_model": true,
+  "features": {
+    "people": {
+      "enabled": true,
+      "model": "fasterrcnn_mobilenet_v3_large_fpn",
+      "device": "auto",
+      "batch_size": 4,
+      "confidence_threshold": 0.5,
+      "store_min_confidence": 0.25,
+      "max_detections": 100,
+      "dedupe_containment": 0.85,
+      "dedupe_iou": 0.35,
+      "min_box_area_ratio": 0.0,
+      "min_size": null
+    },
+    "colors": {
+      "enabled": true,
+      "num_colors": 5,
+      "sample_size": 96,
+      "histogram_bins": [
+        8,
+        3,
+        3
+      ],
+      "layout_size": [
+        16,
+        12
+      ],
+      "kmeans_iterations": 12
+    },
+    "location": {
+      "enabled": true,
+      "use_exif_gps": true,
+      "labels_file": null,
+      "folder_as_location": false,
+      "folder_depth": 1,
+      "gps_radius_m": 150,
+      "semantic_threshold": 0.92,
+      "color_threshold": 0.7,
+      "layout_threshold": 0.8,
+      "refine_passes": 1
+    },
+    "similarity": {
+      "weights": {
+        "semantic": 1.0,
+        "people": 0.2,
+        "color": 0.3,
+        "location": 0.3
+      },
+      "people_scale": 1.0
+    },
+    "persons": {
+      "enabled": true,
+      "garments": null,
+      "patterns": null,
+      "actions": null,
+      "context_scale": 1.6,
+      "max_persons_per_image": 20,
+      "use_in_search": true,
+      "min_label_prob": 0.0,
+      "auto_query_attributes": true,
+      "attribute_boost": 0.03,
+      "person_rerank": true,
+      "rerank_weight": 1.0,
+      "rerank_attribute_weight": 1.0,
+      "rerank_zone_weight": 1.0,
+      "rerank_count_weight": 1.0,
+      "zones": null,
+      "action_zone_weight": 1.0,
+      "action_multi_min": 0.25
+    }
+  },
+  "reasoning": {
+    "enabled": true,
+    "provider": "ollama",
+    "gemini_model": "auto",
+    "model": "claude-opus-5-5",
+    "effort": "low",
+    "max_sub_queries": 4,
+    "timeout_s": 30,
+    "variant_weight": 0.5,
+    "hint_boost": 0.02,
+    "ollama_url": "http://127.0.0.1:11434",
+    "ollama_model": "qwen2.5:3b",
+    "cache_size": 512
+  }
 }

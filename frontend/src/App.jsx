@@ -723,7 +723,9 @@ function RetrievalApp() {
             searchMode,
             modelKey: model,
             durationLimit: nextDurationLimit,
-             reasoning: false,
+            // Backend rewrites the query with an LLM when enabled; it falls
+            // back to normal search (with a warning) if no LLM is configured.
+            reasoning: reasoningEnabled,
           });
         }
       } catch (err) {
@@ -735,7 +737,7 @@ function RetrievalApp() {
         pushToast("warning", "Search failed", getErrorMessage(err));
       }
     },
-    [backendReady, clauseImages, durationLimit, loading, model, pushToast, queryClauses, queryConnectors, resolvedMode, scrollResultsToTop, search, searchMultimodal, settings]
+    [backendReady, clauseImages, durationLimit, loading, model, pushToast, queryClauses, queryConnectors, reasoningEnabled, resolvedMode, scrollResultsToTop, search, searchMultimodal, settings]
   );
 
   const handleSearchInVideo = useCallback(

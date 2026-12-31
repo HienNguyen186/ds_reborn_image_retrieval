@@ -1,6 +1,9 @@
 # Install the appropriate PyTorch wheel first: https://pytorch.org/get-started/locally/
 # The application works on CPU too; auto selects CUDA only if torch supports it.
 torch>=2.2
+# Person counting (features.people): torchvision COCO detector, no extra package.
+# Install the torchvision wheel matching your torch build (see requirements-cuda.txt).
+torchvision>=0.17
 transformers>=4.49,<6
 sentencepiece>=0.2
 pillow>=10.3
@@ -14,3 +17,7 @@ uvicorn>=0.30,<1
 httpx>=0.27,<1
 python-multipart>=0.0.18
 requests>=2.31,<3
+
+# Optional: LLM query reasoning with Claude (reasoning.provider = "anthropic").
+# Key from env ANTHROPIC_API_KEY; never put it in configs. Not needed for Ollama.
+# pip install anthropic
